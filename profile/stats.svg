@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Abdul Rohim's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 2, Total Commits  : 4256, Total PRs: 1162, Total Issues: 2557, Contributed to (last year): 3</desc>
+        <desc id="descId">Total Stars Earned: 2, Total Commits  : 4266, Total PRs: 1166, Total Issues: 2629, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 93.76916124955774;
+        stroke-dashoffset: 93.75401741210287;
       }
     }
   
